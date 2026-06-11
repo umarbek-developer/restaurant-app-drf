@@ -23,7 +23,7 @@ class FoodCreateSerializer(ModelSerializer):
 class FoodUpdateSerializer(ModelSerializer):
     class Meta:
         model = Food
-        fields = '__all'
+        fields = '__all__'
         
     # def validate_amount(self, value):
     #     if value < 1:

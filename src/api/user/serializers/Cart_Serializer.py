@@ -12,7 +12,7 @@ class CartListSerializer(ModelSerializer):
 class CartCreateSerializer(ModelSerializer):
     class Meta:
         model = Cart
-        fields = ['Food', 'amount']
+        fields = ['food', 'amount']
         
     def validate_amount(self, value):
         if value < 1:
